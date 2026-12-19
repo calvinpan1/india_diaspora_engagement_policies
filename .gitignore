@@ -29,3 +29,6 @@ Generated_Datasets/*
 # Local scratch
 .raw_orig/
 .DS_Store
+
+# Pangram AI-detection highlights (local only)
+*pangram_highlights*
